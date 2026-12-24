@@ -1,1 +1,16 @@
 Este es un ejemplo de un archivo usando y demostrando como sirve GIT y GITHUB
+
+
+1. Precursores mecánicos y tarjetas perforadas (siglos XVIII–XIX)
+
+• Telares automatizados: En el siglo XVIII se usaron cintas y tarjetas perforadas para controlar patrones en telares (como los avances de Bouchon, Falcon y el telar de Jacquard en 1801).
+• Máquina Analítica y Ada Lovelace: En el siglo XIX, Charles Babbage diseñó la Máquina Analítica y Lovelace redactó el primer algoritmo pensado para ser ejecutado por una máquina.
+
+2. Computadoras electrónicas y código máquina (años 40–50)
+
+• Arquitectura y primeras máquinas: Con equipos como ENIAC (1946) y el modelo de programa almacenado de Von Neumann, programar implicaba cablear o escribir secuencias en binario.
+• Ensamblador y compiladores: Aparecieron mnemónicos (lenguaje ensamblador) y los primeros compiladores (impulsados por Grace Hopper), reduciendo la fricción frente al código máquina.
+
+3. Lenguajes de alto nivel y programación estructurada (años 50–70)
+
+• Cálculo y negocios: FORTRAN (1957) abrió paso al cómputo científico y COBOL (1959) a sistemas empresariales y bancarios que siguen activos.
