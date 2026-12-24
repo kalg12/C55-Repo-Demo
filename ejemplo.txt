@@ -1,0 +1,1 @@
+Este es un ejemplo de un archivo usando y demostrando como sirve GIT y GITHUB
